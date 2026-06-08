@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Production Line Logging</title>
+    <style>
+        body { 
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; 
+            margin: 0;
+            padding: 50px; 
+            background-color: #f4ece1; 
+            color: #4a3b32;  
+        }
+        .form-box { 
+            max-width: 500px; 
+            background: #fdfdf8; 
+            padding: 20px; 
+            border: 1px solid #d7c5c5; 
+            border-radius: 5px; 
+            margin: auto; 
+        }
+        label { 
+            display: block; 
+            margin-top: 10px; 
+            font-weight: bold; 
+        }
+        input, select { 
+            width: 100%; 
+            padding: 8px; 
+            margin-top: 5px; 
+            box-sizing: border-box; 
+        }
+        .btn-submit { 
+            background-color: #1f9623; 
+            color: white; 
+            border: none; 
+            padding: 11px; 
+            margin-top: 12px; 
+            cursor: pointer; 
+            width: 48%; 
+        }
+        .btn-reset { 
+            background-color: #c61a0d; 
+            color: white; 
+            border: none; 
+            padding: 11px; 
+            margin-top: 12px; 
+            cursor: pointer; 
+            width: 48%; 
+            float: right; 
+        }
+        a { 
+            display: block; 
+            margin-top: 15px; 
+            text-decoration: none; 
+            color: #0054a8; 
+            text-align: center; 
+        }
+    </style>
+</head>
+<body>
+
+    <div class="form-box">
+        <h2>Digital Shift Log</h2>
+        
+        <form name="biscuitForm" method="POST" action="#">
+            
+            <label>Production Date:</label>
+            <input type="date" name="production_date" required>
+
+            <label>Work Shift:</label>
+            <select name="shift" required>
+                <option value="Morning">Morning Shift (06:00 - 14:00)</option>
+                <option value="Afternoon">Afternoon Shift (14:00 - 22:00)</option>
+                <option value="Night">Night Shift (22:00 - 06:00)</option>
+            </select>
+
+            <label>Flour Consumption (Kg):</label>
+            <input type="number" name="flour_bags" placeholder="e.g. 200" required>
+
+            <label>Total Biscuits Produced (Units):</label>
+            <input type="number" name="biscuits_produced" placeholder="e.g. 5000" required>
+
+            <label>Defective Biscuits (Units):</label>
+            <input type="number" name="defective_produced" placeholder="e.g. 45" required>
+
+            <input type="submit" name="submit" value="Submit" class="btn-submit"/> 
+            <input type="reset" name="reset" value="Clear" class="btn-reset"/> 
+        </form>
+        
+        <br>
+        <a href="index_bisquits.html"> Return to Dashboard</a>
+    </div>
+
+</body>
+</html>
